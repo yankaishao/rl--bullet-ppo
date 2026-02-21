@@ -1,0 +1,15 @@
+numpy>=1.24
+torch>=2.1
+gymnasium>=0.29
+pybullet>=3.2.6
+pybullet-envs-gymnasium>=0.4.0
+tqdm>=4.66
+tensorboard>=2.14
+matplotlib>=3.7
+moviepy>=1.0.3
+lark>=1.1.9
+pygame>=2.5.2
+pandas>=2.0
+pyyaml>=6.0
+pytest>=7.4
+-e .

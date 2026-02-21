@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+
+# Outputs
+out/
+runs/
+logs/
+*.pt
+*.pth
+*.mp4
+*.png
+*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
